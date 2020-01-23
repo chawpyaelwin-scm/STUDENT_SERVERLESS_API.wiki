@@ -83,26 +83,26 @@
      * 10.2 alte-meister-front project have four graphql_endpoints (local,development,staging and production). 
          ![](https://user-images.githubusercontent.com/45645131/72959226-215a0780-3dd8-11ea-8f0e-d5c8697809a7.png)  
          
-        By referencing following picture, For No.1
+        By referencing picture, For No.1
 
            local => use http://localhost:3000/graphql
 	       development => use https://oaskjzw2ubd3vbsvjaw7ekmtqu.appsync-api.ap-northeast-1.amazonaws.com/graphql
            staging => use https://da4nr5vw75ht5gxqgfzp3g2qgq.appsync-api.ap-northeast-1.amazonaws.com/graphql
 	       production => use https://vhwcpvrymfhulej2c2c7jtxlma.appsync-api.ap-northeast-1.amazonaws.com/graphql
 	
-	    By referencing following picture, For No.2
+	    By referencing picture, For No.2
  
 	       `If you get the data from server => use 'query' document and
 
 	       If you post and put the data to server => use 'mutation'`
      
-	    By referencing following picture, For No.3
+	    By referencing picture, For No.3
 
 	       `Click the ADD QUERY under fileds of query or mutation as following picture.
             You will get the query in No.3 place. 
             If occur the red line in No.3 place,you must add the arguments which is you want to get.`
 
-         By referencing following picture, For No.4
+         By referencing picture, For No.4
 
                `You can see response result.`
 	
