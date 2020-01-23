@@ -38,7 +38,7 @@
       * 5.4.1 connect with staging endpoint server=> 
             https://da4nr5vw75ht5gxqgfzp3g2qgq.appsync-api.ap-northeast-1.amazonaws.com/graphql 
 
-6. **Reference the following link to Writing Code**
+6. **Reference the following to Writing Code**
    * https://element.eleme.io/#/en-US/component
 
 7. **How to create new form(page)?**
