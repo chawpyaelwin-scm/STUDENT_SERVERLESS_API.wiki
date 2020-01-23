@@ -66,8 +66,13 @@
         *  8.5.1 [Sample Pull Request](https://github.com/TheDesignium/alte-meister-front/pull/270#issue-363452135)
        
 9. **Slack Deploy URL**
-   after making 8.5 => appear the deploy url in channel #alte-meister-notify of slack app    
-   if the deploy url didn't appear,https://drb4mh1rl6usj.cloudfront.net/yourbranchName/index.html
+
+   * 9.1 after making 8.4 => appear the deploy url in channel #alte-meister-notify of slack app
+    
+      ![](https://user-images.githubusercontent.com/45645131/72966820-35a8ff00-3dee-11ea-87de-ce2fb0d158d5.PNG)  
+    
+    * 9.2 if the deploy url didn't appear,https://drb4mh1rl6usj.cloudfront.net/yourbranchName/index.html
+    * 9.3 You can test your pushing contents in that deploy url.
   
     
 10. **How to test the GraphQL API?**
