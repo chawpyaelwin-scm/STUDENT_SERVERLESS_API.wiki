@@ -12,7 +12,8 @@
 
 2. **How does a new developer clone the repo onto their computer?**
 
-    * open terminal in your computer and write command  `git clone git@github.com:TheDesignium/alte-meister-front.git`
+    * open terminal in your computer and write command  
+      `git clone git@github.com:TheDesignium/alte-meister-front.git`
 
 
 3. **What’s the suggested text editor and how to use it?**
@@ -26,25 +27,26 @@
 
 5. **What are the different environments and how to run it?**
     * 5.1 local_development(environment) => npm run serve 
-	 * 5.1.1 connect with local endpoint server =>  http://localhost:3000/graphql 
+      * 5.1.1 connect with local endpoint server =>  http://localhost:3000/graphql 
     * 5.2 develop(environment) => npm run serve:develop
-	 * 4.2.1 connect with development endpoint server => 
+      * 5.2.1 connect with development endpoint server => 
             https://oaskjzw2ubd3vbsvjaw7ekmtqu.appsync-api.ap-northeast-1.amazonaws.com/graphql
     * 5.3 production(environment) => npm run serve:production
-	 * 5.3.1 connect with local production endpoint server =>  
+      * 5.3.1 connect with local production endpoint server =>  
             https://vhwcpvrymfhulej2c2c7jtxlma.appsync-api.ap-northeast-1.amazonaws.com/graphql
     * 5.4 staging(environment) => npm run serve:staging
-	 * 5.4.1 connect with staging endpoint server=> 
+      * 5.4.1 connect with staging endpoint server=> 
             https://da4nr5vw75ht5gxqgfzp3g2qgq.appsync-api.ap-northeast-1.amazonaws.com/graphql 
 
 6. **Reference the following link to Writing Code**
    * https://element.eleme.io/#/en-US/component
 
 7. **How to create new form(page)?**
-   * router.js => vue file => usecase => service 
-   * router.js => vue file => store (store data as temporarily)
+   * 7.1 router.js => vue file => usecase => service 
+   * 7.2 router.js => vue file => store (store data as temporarily)
+   * 7.3 step by step
     ![](https://user-images.githubusercontent.com/45645131/72956677-046d0680-3dcf-11ea-8f61-f72b1256665a.PNG)
-   * If you want to know the file structure ,you can see in
+   * 7.4 If you want to know the file structure ,you can see in
     https://github.com/TheDesignium/alte-meister-front/blob/master/README.md
 
 8. **How to create new git branch? (Manual)**
@@ -70,7 +72,7 @@
     
 10. **How to test the GraphQL API?**
      * 10.1 We can test the GraphQL API using Altair GraphQL Client.
-	 * 10.1.1 Add Altair GraphQL Client?
+      * 10.1.1 Add Altair GraphQL Client?
            (https://chrome.google.com/webstore/detail/altair-graphql-client/flnheeellpciglgpaodhkhmapeljopja?) in your 
             browser 
      * 10.2 alte-meister-front project have four graphql_endpoints (local,development,staging and production). 
