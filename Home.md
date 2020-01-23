@@ -9,6 +9,7 @@
    * 1.1 open terminal and write command `npm install -g vue-cli`  
 
 
+
 2. How does a new developer clone the repo onto their computer? 
     * 2.1 open terminal and write command  `git clone git@github.com:TheDesignium/alte-meister-front.git`
 
@@ -34,4 +35,7 @@
 
 6. Reference the following link to Writing Code
    * https://element.eleme.io/#/en-US/component
+
+7. How to create new form(page)?
+   * 
    
