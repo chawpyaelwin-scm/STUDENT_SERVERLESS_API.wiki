@@ -72,7 +72,7 @@
     
 10. **How to test the GraphQL API?**
      * 10.1 We can test the GraphQL API using Altair GraphQL Client.
-      * 10.1.1 Add Altair GraphQL Client?
+        * 10.1.1 Add Altair GraphQL Client?
            (https://chrome.google.com/webstore/detail/altair-graphql-client/flnheeellpciglgpaodhkhmapeljopja?) in your 
             browser 
      * 10.2 alte-meister-front project have four graphql_endpoints (local,development,staging and production). 
