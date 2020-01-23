@@ -1,7 +1,7 @@
 ### Project Title
 - alte_meister_front
 
-### What programming language, from frontend to backend?
+### What programming language use(front-end)?
 - Vue JS
 
 ### Contents
