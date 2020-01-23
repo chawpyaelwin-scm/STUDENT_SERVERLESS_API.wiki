@@ -58,8 +58,9 @@
            (https://chrome.google.com/webstore/detail/altair-graphql-client/flnheeellpciglgpaodhkhmapeljopja? 
             hl=enextension) in your browser 
     * 9.2 alte-meister-front project have four graphql_endpoints (local,development,staging and production).
-
-	   For No.1
+         
+ 
+	    By referencing following picture, For No.1
 
               local => use http://localhost:3000/graphql 
 
@@ -69,21 +70,21 @@
 
 	       production => use https://vhwcpvrymfhulej2c2c7jtxlma.appsync-api.ap-northeast-1.amazonaws.com/graphql
 	
-	   For No.2 
+	     By referencing following picture, For No.2 
 
 	       If you get the data from server => use 'query' document and 
 	       If you post and put the data to server => use 'mutation'
      
-	   For No.3
+	     By referencing following picture, For No.3
 
 	      Click the ADD QUERY under fileds of query or mutation as following picture.
               You will get the query in No.3 place. 
               If occur the red line in No.3 place,you must add the arguments which is you want to get.
 
 
-        For No.4 => `You can see response result.`
+         By referencing following picture, For No.4 => `You can see response result.`
 	
-	      
+	![](https://user-images.githubusercontent.com/45645131/72959226-215a0780-3dd8-11ea-8f0e-d5c8697809a7.png)     
       If you learn more about the qraphql,can go to https://graphql.org/learn/
 
 	
