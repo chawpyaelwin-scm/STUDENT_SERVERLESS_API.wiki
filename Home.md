@@ -37,5 +37,33 @@
    * https://element.eleme.io/#/en-US/component
 
 7. How to create new form(page)?
-   * 
+   * router.js => vue file => usecase => service 
+   * router.js => vue file => store (store data as temporarily)
+    ![](https://user-images.githubusercontent.com/45645131/72956677-046d0680-3dcf-11ea-8f61-f72b1256665a.PNG)
+
+8. How to create new git branch? (Manual) 
+   * 8.1. open terminal under project folder 
+   * 8.2  write command `git checkout -b yourBranchName`
+     * 8.2.1 **branch name format** => `features/yourName/yearmonth/issueNumber ` 
+   * 8.3 commit your sources changes as following picture
+      
+   * 8.4 push your commit as following picture 
+   
+   * 8.5 after pushing,create pull request to merge your branch into staging 
+      `Pull Request Sample
+			# Abstract
+			- xx
+
+			# What is fixed
+			- [x] 
+			- [x] 
+			
+			# How to check this PR
+			 Please check the following files :
+			 - file name
+
+			 - Confirm URL : https://drb4mh1rl6usj.cloudfront.net/YourBranchName/index.html	
+
+			# References Issue
+			   Refs [#IssueNumberOnly](YourIssueLink)`
    
