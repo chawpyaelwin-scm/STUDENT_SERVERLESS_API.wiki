@@ -6,13 +6,13 @@
 
 ### Contents
 1. **How can necessary languages and frameworks be installed?**
-   * open terminal and write command `npm install -g vue-cli`  
+   * open terminal in your computer and write command `npm install -g vue-cli`  
 
 
 
 2. **How does a new developer clone the repo onto their computer?**
 
-    * open terminal and write command  `git clone git@github.com:TheDesignium/alte-meister-front.git`
+    * open terminal in your computer and write command  `git clone git@github.com:TheDesignium/alte-meister-front.git`
 
 
 3. **What’s the suggested text editor and how to use it?**
