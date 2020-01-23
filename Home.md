@@ -50,20 +50,7 @@
    * 8.4 push your commit as following picture 
    
    * 8.5 after pushing,create pull request to merge your branch into staging 
-      `Pull Request Sample
-			# Abstract
-			- xx
+       
+      
 
-			# What is fixed
-			- [x] 
-			- [x] 
 			
-			# How to check this PR
-			 Please check the following files :
-			 - file name
-
-			 - Confirm URL : https://drb4mh1rl6usj.cloudfront.net/YourBranchName/index.html	
-
-			# References Issue
-			   Refs [#IssueNumberOnly](YourIssueLink)`
-   
